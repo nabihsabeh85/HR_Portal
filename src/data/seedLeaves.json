@@ -1,0 +1,11 @@
+[
+  {
+    "id": "leave-1",
+    "employeeId": "emp-1",
+    "employeeName": "John Employee",
+    "startDate": "2026-04-25",
+    "endDate": "2026-04-27",
+    "reason": "Family function",
+    "status": "pending"
+  }
+]

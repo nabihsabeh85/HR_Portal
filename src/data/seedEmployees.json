@@ -1,0 +1,13 @@
+[
+  {
+    "id": "emp-1",
+    "userId": "u-emp-1",
+    "fullName": "John Employee",
+    "email": "john@company.com",
+    "phone": "555-0100",
+    "department": "Engineering",
+    "jobTitle": "Frontend Developer",
+    "joinDate": "2024-08-12",
+    "address": "12 Main Street, New York"
+  }
+]

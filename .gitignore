@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.local-node/
+*.log
+*.tar.gz
+.DS_Store
